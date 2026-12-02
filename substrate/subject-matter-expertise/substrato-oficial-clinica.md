@@ -923,7 +923,7 @@ InformaêÂ§êÂµes antigas devem ser removidas ou marcadas claramente com
 
 | Data | AlteraêÂ§êÂ£o | ResponsêÂ¡vel |
 |---|---|---|
-| 14/07/2026 | CriaêÂ§êÂ£o do substrato fictêÂ­cio inicial | Equipe ARCKHê |
+| 14/07/2026 | CriaêÂ§êÂ£o do substrato fictêÂ­cio inicial | Equipe ARCKHÉ |
 
 ---
 
