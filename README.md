@@ -1,26 +1,29 @@
-[![arckhe-criaagentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-criaagentes/guia/index.html)
-
 # arckhe-criaagentes — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-criaagentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-criaagentes/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-criaagentes/guia/index.html
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-criaagentes/guia/](https://linnoff88-dev.github.io/arckhe-criaagentes/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `agents/` | Conteúdo publicado |
-| `guia/` | Conteúdo publicado |
-| `rules/` | Conteúdo publicado |
-| `skills/` | Conteúdo publicado |
-| `substrate/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `OS-AUDIT.md`
+- `agents`
+- `guia`
+- `memory.md`
+- `rules`
+- `skills`
+- `substrate`
+- `tools.md`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-criaagentes/guia/index.html)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-criaagentes)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-criaagentes](https://github.com/linnoff88-dev/arckhe-criaagentes)
+ARCKHÉ AI · [arckhe-criaagentes](https://github.com/linnoff88-dev/arckhe-criaagentes)
